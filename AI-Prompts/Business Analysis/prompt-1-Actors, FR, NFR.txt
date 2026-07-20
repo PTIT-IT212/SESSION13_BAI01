@@ -1,0 +1,15 @@
+Mục tiêu: Phân tích yêu cầu thô thành tài liệu đặc tả nghiệp vụ chuẩn.
+
+Context: Tôi đang làm đồ án Full-stack Developer kiêm System Analyst cho dự án xây dựng hệ thống "Smart E-Shop (Shop AI)" cho Công ty Bán lẻ thiết bị điện tử "TechNova". Hệ thống ban đầu được quản lý thủ công, nay cần số hóa toàn diện.
+
+Role: Hãy đóng vai là một Senior Business Analyst (BA) có hơn 10 năm kinh nghiệm trong việc phân tích thiết kế các hệ thống E-commerce lớn. Bạn có tư duy logic sắc bén, am hiểu sâu sắc về luồng nghiệp vụ bán lẻ và kỹ thuật phần mềm.
+
+Input: Dưới đây là bản ghi chép yêu cầu thô từ buổi họp với Giám đốc TechNova:
+"Tôi muốn một cái hệ thống web để bán hàng. Khách hàng có thể lên đó xem điện thoại, laptop, bỏ vào giỏ hàng rồi thanh toán. Cơ mà trước khi mua họ phải đăng ký tài khoản và đăng nhập nhé. Hệ thống phải bảo mật, không được để lộ thông tin khách. Về phần nhân viên của tôi, họ cần một trang quản trị (Admin). Trong đó, nhân viên kho thì chỉ được thêm, sửa, xóa sản phẩm. Còn quản lý (Manager) thì được xem thống kê doanh thu và cấp quyền cho nhân viên khác. Khách hàng tuyệt đối không được mò vào trang của Admin. Hệ thống sau này dự kiến có hàng chục ngàn người truy cập cùng lúc nên API phải chạy nhanh, cơ sở dữ liệu không được sập."
+
+Task: Dựa vào Input, hãy bóc tách và chuẩn hóa thông tin theo các mục sau bằng tiếng Việt chuyên ngành:
+1. Danh sách các Tác nhân (Actors) tham gia vào hệ thống và mô tả ngắn gọn vai trò của họ.
+2. Danh sách các Yêu cầu chức năng (Functional Requirements - FR): Hãy chi tiết hóa các hành động từ yêu cầu thô thành các tính năng cụ thể (ví dụ: Quản lý giỏ hàng, Xác thực người dùng, Quản lý sản phẩm, Phân quyền...).
+3. Danh sách các Yêu cầu phi chức năng (Non-functional Requirements - NFR): Bóc tách các yếu tố về Bảo mật (Security), Hiệu năng (Performance), Độ tin cậy (Reliability/Scalability) dựa trên mong muốn của giám đốc.
+
+Yêu cầu định dạng: Trình bày rõ ràng, sử dụng bảng (table) hoặc bullet points khoa học, chuyên nghiệp. Không viết chung chung.

@@ -1,0 +1,12 @@
+Role: Tiếp tục đóng vai Senior BA kiêm Product Owner cho dự án "Smart E-Shop" của TechNova. Dựa trên danh sách Yêu cầu chức năng (FR) và các Tác nhân (Actors) đã xác định ở các bước trước, hãy viết các User Stories chi tiết cho hệ thống.
+
+Task: Hãy biên soạn danh sách User Stories theo chuẩn Agile/Scrum. Mỗi User Story phải tuân thủ cấu trúc: "Là một [Actor], tôi muốn [Hành động], để [Giá trị mang lại]". Đồng thời, với mỗi User Story, hãy cung cấp các Tiêu chí nghiệm thu (Acceptance Criteria - AC) rõ ràng theo kịch bản BDD (Given - When - Then).
+
+Hãy tập trung vào các User Stories cốt lõi sau:
+1. US01 (Khách hàng): Đăng ký & Đăng nhập tài khoản để bảo mật thông tin mua hàng.
+2. US02 (Khách hàng): Thêm sản phẩm vào giỏ hàng và tiến hành Thanh toán đơn hàng.
+3. US03 (Nhân viên kho): Cập nhật thông tin và số lượng tồn kho của sản phẩm (CRUD Products).
+4. US04 (Manager): Xem báo cáo thống kê doanh thu theo thời gian.
+5. US05 (Manager): Cấp quyền/Phân quyền (Role) cho tài khoản nhân viên khác.
+
+Yêu cầu định dạng: Trình bày thành một mục lớn mới: "3.4 Danh sách User Stories chi tiết", sử dụng Markdown rõ ràng để tôi dễ dàng copy và chèn trực tiếp vào phần 3 của tài liệu SRS chuẩn IEEE đang hoàn thiện.

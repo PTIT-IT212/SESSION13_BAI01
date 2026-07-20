@@ -1,0 +1,15 @@
+Role: Tiếp tục đóng vai Senior BA kiêm Data Architect. Dựa trên kết quả bóc tách các yêu cầu chức năng (FR) và tác nhân (Actors) ở bước trước, hãy thiết kế kiến trúc hệ thống dạng mã nguồn trực quan.
+
+Task: Hãy sinh mã code Mermaid (Mermaid JS) cho 2 loại sơ đồ sau:
+
+1. Sơ đồ Use Case tổng quan (Use Case Diagram):
+- Phải thể hiện rõ các Actor (Khách hàng, Nhân viên kho, Quản lý) và hệ thống phân quyền (RBAC - Role-Based Access Control).
+- Chỉ rõ các Use Case chính như: Đăng ký/Đăng nhập, Xem sản phẩm, Thêm vào giỏ hàng, Thanh toán, Quản lý kho sản phẩm, Xem thống kê doanh thu, Quản lý phân quyền.
+- Thể hiện các quan hệ <<include>> hoặc <<extend>> nếu cần thiết (ví dụ: Thanh toán bắt buộc phải Đăng nhập).
+
+2. Sơ đồ thực thể kết nối Cơ sở dữ liệu (Entity Relationship Diagram - ERD):
+- Thiết kế mô hình dữ liệu quan hệ cho các bảng cốt lõi bao gồm ít nhất: Users, Roles, Products, Orders, Order_Items.
+- Trong từng thực thể (Entity), phải chỉ rõ: Khóa chính (PK), Khóa ngoại (FK), và các thuộc tính (Attributes) cơ bản phù hợp với ngành hàng điện tử (ví dụ: name, price, stock, status, created_at, v.v.).
+- Thể hiện chính xác mối quan hệ giữa các bảng (1-n, n-n, 1-1) bằng cú pháp ký hiệu của Mermaid ERD (ví dụ: `||--|{`).
+
+Yêu cầu định dạng: Cung cấp mã nguồn Mermaid đặt riêng biệt trong các khối code ```mermaid. Đảm bảo mã nguồn không bị lỗi cú pháp để tôi có thể copy-paste trực tiếp vào các trình render như Notion hoặc Mermaid Live Editor.

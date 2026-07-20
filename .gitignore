@@ -1,0 +1,24 @@
+# Gradle build files
+.gradle/
+**/build/
+**/bin/
+**/out/
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.classpath
+.project
+.sts4-cache/
+
+# Operating System files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
+.env

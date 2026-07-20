@@ -1,0 +1,16 @@
+Mục tiêu: Rà soát, tối ưu hóa và nghiệm thu tài liệu Đặc tả Yêu cầu Phần mềm (SRS) cho hệ thống "Smart E-Shop" (TechNova).
+
+Context: Tôi đã xây dựng xong bộ khung tài liệu SRS bao gồm: Giới thiệu (IEEE 830), Mô tả tổng quan (Actors, FR, NFR), Sơ đồ UML (Use Case, ERD dạng Mermaid) và Danh sách User Stories kèm Acceptance Criteria (AC). Hệ thống được phát triển theo kiến trúc Web Service: Backend Spring Boot (REST API, MySQL) và Frontend React.
+
+Role: Hãy kích hoạt bộ Skill có sẵn của bạn về "Senior System Analyst", "Technical Architect" và "Software Quality Assurance (QA)". Hãy đóng vai một chuyên gia kiểm định độc lập, có tư duy phản biện cao và cực kỳ khắt khe về mặt logic hệ thống.
+
+Task: Hãy tiến hành rà soát toàn bộ tài liệu SRS hiện tại dựa trên các tiêu chí sau:
+1. Thiếu thì thêm (Gap Analysis): Phát hiện các kịch bản nghiệp vụ hoặc yêu cầu phi chức năng còn thiếu sót (Ví dụ: Cơ chế xử lý khi token JWT hết hạn, xử lý tranh chấp kho hàng khi vấp phải luồng hàng chục ngàn truy cập đồng thời - Concurrency, hoặc logic hủy đơn/hoàn tiền).
+2. Thừa thì bỏ (Pruning): Loại bỏ các mô tả trùng lặp, các tính năng đi quá xa so với yêu cầu thô ban đầu của Giám đốc TechNova (tránh hiện tượng Scope Creep).
+3. Chuẩn hóa cấu trúc: Đảm bảo tính nhất quán giữa Sơ đồ Use Case, Mô tả chức năng (FR) và các thực thể trong sơ đồ ERD (Ví dụ: Mọi thực thể trong ERD phải phục vụ cho ít nhất một chức năng hoặc User Story).
+
+Output mong muốn:
+- Nhận xét ngắn gọn các điểm chưa ổn, các lỗ hổng logic hiện tại.
+- Đưa ra các đoạn nội dung/mục chỉnh sửa, bổ sung cụ thể (viết dưới dạng Markdown sẵn sàng để cập nhật vào tài liệu tổng).
+
+Hãy thực hiện rà soát một cách nghiêm túc và chuyên nghiệp nhất.
